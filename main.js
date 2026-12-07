@@ -192,7 +192,7 @@ const MLBB_HEROES = [
   { name: "Minotaur", role: "tank", roleLabel: "Tank / Support", lane: "Roam", image: "https://liquipedia.net/commons/images/f/f7/ML_icon_Minotaur_2021.png" },
   { name: "Minsitthar", role: "fighter", roleLabel: "Fighter", lane: "EXP Lane / Roam", image: "https://liquipedia.net/commons/images/8/84/ML_icon_Minsitthar_2023.png" },
   { name: "Miya", role: "marksman", roleLabel: "Marksman", lane: "Gold Lane", image: "https://liquipedia.net/commons/images/9/95/ML_icon_Miya_2023.png" },
-  { name: "Moskov", role: "marksman", roleLabel: "Marksman", lane: "Gold Lane", image: "https://liquipedia.net/mobilelegends/Moskov" },
+  { name: "Moskov", role: "marksman", roleLabel: "Marksman", lane: "Gold Lane", image: "https://liquipedia.net/commons/images/f/fc/ML_icon_Moskov_2023.png" },
   { name: "Nana", role: "mage", roleLabel: "Mage", lane: "Mid Lane", image: "https://liquipedia.net/commons/images/4/41/ML_icon_Nana.png" },
   { name: "Natalia", role: "assassin", roleLabel: "Assassin", lane: "Roam / Jungle", image: "https://liquipedia.net/commons/images/b/b7/ML_icon_Natalia.png" },
   { name: "Natan", role: "marksman", roleLabel: "Marksman", lane: "Gold Lane", image: "https://liquipedia.net/commons/images/c/ce/ML_icon_Natan.png" },
