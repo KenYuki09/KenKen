@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Complete MLBB Hero Guides: best builds, emblems, skill combos, counter-picks, and pros & cons for Tank, Fighter, Assassin, Mage, Marksman, and Support." />
+  <title>MLBB Hero Guides, Builds &amp; Counters | MLBB Master Guide Hub</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-bar">
+      <a href="index.html" class="logo">MLBB Master Guide Hub</a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation">☰</button>
+      <nav class="nav-links" id="navLinks">
+        <a href="index.html">Home</a>
+        <a href="heroes.html" class="active">Hero Guides</a>
+        <a href="strategies.html">Strategies</a>
+        <a href="tier-list.html">Tier List</a>
+        <a href="faq.html">FAQ</a>
+        <a href="about.html">About &amp; Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero-banner">
+      <h1>MLBB Hero Guides &amp; Best Builds</h1>
+      <p>Filter by role or search any hero to view skill combos, core items, emblems, and counter-picks. Check where they rank on our <a href="tier-list.html" class="inline-link">Meta Tier List</a>.</p>
+      <div class="search-box">
+        <input type="search" id="heroSearch" placeholder="Search hero name or lane (e.g., Tigreal, Ling, Gold Lane)..." aria-label="Search heroes" />
+      </div>
+      <div class="filter-bar" role="group" aria-label="Filter heroes by role">
+        <button class="filter-btn active" data-role="all">All Roles</button>
+        <button class="filter-btn" data-role="tank">Tank</button>
+        <button class="filter-btn" data-role="fighter">Fighter</button>
+        <button class="filter-btn" data-role="assassin">Assassin</button>
+        <button class="filter-btn" data-role="mage">Mage</button>
+        <button class="filter-btn" data-role="marksman">Marksman</button>
+        <button class="filter-btn" data-role="support">Support</button>
+      </div>
+    </section>
+
+    <section aria-labelledby="hero-list-heading">
+      <h2 id="hero-list-heading">Hero Database (<span id="heroCount">0</span> Heroes)</h2>
+      <div class="grid" id="heroGrid"></div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>MLBB Master Guide Hub — Community resource for Mobile Legends players.</p>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>

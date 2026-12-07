@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="MLBB Meta Tier List: role-by-role hero rankings and solo-queue pick recommendations for Mobile Legends." />
+  <title>MLBB Meta Tier List &amp; Role Rankings | MLBB Master Guide Hub</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-bar">
+      <a href="index.html" class="logo">MLBB Master Guide Hub</a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation">☰</button>
+      <nav class="nav-links" id="navLinks">
+        <a href="index.html">Home</a>
+        <a href="heroes.html">Hero Guides</a>
+        <a href="strategies.html">Strategies</a>
+        <a href="tier-list.html" class="active">Tier List</a>
+        <a href="faq.html">FAQ</a>
+        <a href="about.html">About &amp; Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero-banner">
+      <h1>MLBB Meta Tier List</h1>
+      <p>Filter hero tiers by role to find strong picks for solo queue, duo/trio play, and ranked climb.</p>
+      <div class="filter-bar" role="group" aria-label="Filter tier list by role">
+        <button class="filter-btn active" data-tier-role="all">All Roles</button>
+        <button class="filter-btn" data-tier-role="tank">Tank</button>
+        <button class="filter-btn" data-tier-role="fighter">Fighter</button>
+        <button class="filter-btn" data-tier-role="assassin">Assassin</button>
+        <button class="filter-btn" data-tier-role="mage">Mage</button>
+        <button class="filter-btn" data-tier-role="marksman">Marksman</button>
+        <button class="filter-btn" data-tier-role="support">Support</button>
+      </div>
+    </section>
+
+    <section aria-labelledby="tier-rankings-heading">
+      <h2 id="tier-rankings-heading">Current Role Rankings</h2>
+      <div class="grid" id="tierGrid">
+        <article class="card tier-card" data-role="tank">
+          <span class="badge tier-s">S Tier • Tank / Roam</span>
+          <h3>Tigreal</h3>
+          <p>High-impact teamfight initiation, crowd control, and strong objective zoning.</p>
+          <a href="heroes.html">View Tigreal Build &amp; Combo →</a>
+        </article>
+
+        <article class="card tier-card" data-role="assassin">
+          <span class="badge tier-s">S Tier • Assassin / Jungle</span>
+          <h3>Ling</h3>
+          <p>Fast map mobility, high pick-off potential, and strong backline pressure once core items are online.</p>
+          <a href="heroes.html">View Ling Build &amp; Combo →</a>
+        </article>
+
+        <article class="card tier-card" data-role="mage">
+          <span class="badge tier-s">S Tier • Mage / Mid</span>
+          <h3>Valentina</h3>
+          <p>Flexible ultimate theft, reliable wave clear, and strong counter-engage in mid-to-late teamfights.</p>
+          <a href="heroes.html">View Valentina Build &amp; Combo →</a>
+        </article>
+
+        <article class="card tier-card" data-role="fighter">
+          <span class="badge tier-a">A Tier • Fighter / EXP</span>
+          <h3>Yu Zhong</h3>
+          <p>Strong sustain in extended skirmishes and reliable dive threat onto backline carries.</p>
+          <a href="heroes.html">View Yu Zhong Build &amp; Combo →</a>
+        </article>
+
+        <article class="card tier-card" data-role="marksman">
+          <span class="badge tier-a">A Tier • Marksman / Gold</span>
+          <h3>Beatrix</h3>
+          <p>Versatile weapon kit with strong lane trading and burst damage across game stages.</p>
+          <a href="heroes.html">View Beatrix Build &amp; Combo →</a>
+        </article>
+
+        <article class="card tier-card" data-role="support">
+          <span class="badge tier-a">A Tier • Support / Roam</span>
+          <h3>Mathilda</h3>
+          <p>High rotation speed, shield/dash utility for teammates, and quick pick-off setup.</p>
+          <a href="heroes.html">View Mathilda Build &amp; Combo →</a>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>MLBB Master Guide Hub — Community resource for Mobile Legends players.</p>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>

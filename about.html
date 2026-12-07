@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="About MLBB Master Guide Hub: mission, creator background, community guidelines, and contact form for Mobile Legends players." />
+  <title>About &amp; Contact | MLBB Master Guide Hub</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-bar">
+      <a href="index.html" class="logo">MLBB Master Guide Hub</a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation">☰</button>
+      <nav class="nav-links" id="navLinks">
+        <a href="index.html">Home</a>
+        <a href="heroes.html">Hero Guides</a>
+        <a href="strategies.html">Strategies</a>
+        <a href="tier-list.html">Tier List</a>
+        <a href="faq.html">FAQ</a>
+        <a href="about.html" class="active">About &amp; Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero-banner">
+      <h1>About MLBB Master Guide Hub</h1>
+      <p>Free, clear, and practical Mobile Legends guides built for players at every rank—especially mobile-first and Southeast Asian players.</p>
+    </section>
+
+    <section aria-labelledby="mission-heading">
+      <h2 id="mission-heading">Mission &amp; Creator Info</h2>
+      <div class="grid">
+        <article class="card">
+          <span class="badge">Our Mission</span>
+          <h3>Clear, Patch-Ready Guides</h3>
+          <p>We organize hero builds, emblems, counter-picks, lane strategies, and tier lists in one distraction-free place without paywalls or confusing jargon.</p>
+          <a href="heroes.html">Browse Hero Guides →</a>
+        </article>
+
+        <article class="card">
+          <span class="badge">Creator</span>
+          <h3>Kenny Rex G. Bolohabo</h3>
+          <p>Created as part of the MLBB Master Guide Hub project for PROF 106 (Search Engine Optimization), focusing on mobile usability, clean structure, and helpful player guides.</p>
+          <a href="strategies.html">Explore Strategy Library →</a>
+        </article>
+
+        <article class="card">
+          <span class="badge">Community</span>
+          <h3>Suggestions &amp; Feedback</h3>
+          <p>Spotted an outdated build, want a specific hero covered, or have rank-up questions? Send a message using the form below.</p>
+          <a href="faq.html">Visit Player FAQ →</a>
+        </article>
+      </div>
+    </section>
+
+    <section aria-labelledby="contact-heading">
+      <h2 id="contact-heading">Contact &amp; Guide Requests</h2>
+      <form class="card contact-form" id="contactForm">
+        <div class="form-group">
+          <label for="senderName">Your Name</label>
+          <input type="text" id="senderName" name="senderName" placeholder="Enter your name" required />
+        </div>
+
+        <div class="form-group">
+          <label for="senderEmail">Email Address</label>
+          <input type="email" id="senderEmail" name="senderEmail" placeholder="you@example.com" required />
+        </div>
+
+        <div class="form-group">
+          <label for="senderMessage">Message or Hero Guide Request</label>
+          <textarea id="senderMessage" name="senderMessage" rows="4" placeholder="Tell us which hero, build, or strategy guide you want next..." required></textarea>
+        </div>
+
+        <button type="submit" class="submit-btn">Send Message</button>
+        <p class="form-status" id="formStatus" aria-live="polite"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>MLBB Master Guide Hub — Community resource for Mobile Legends players.</p>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>
