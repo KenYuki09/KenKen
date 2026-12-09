@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://kenyuki09.github.io/KenKen/
+Sitemap: https://kenyuki09.github.io/MLBB_Guide_Tricks_& Details/
